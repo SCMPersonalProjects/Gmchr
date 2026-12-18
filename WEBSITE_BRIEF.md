@@ -2,13 +2,13 @@
 
 ## 1. Website vision
 
-Develop gmchr.com into a distinctive, founder-led international HR practice and knowledge platform, with a particular focus on Bhutan, Gelephu Mindfulness City (GMC) and the evolving Asian economy.
+Develop gmchr.com into a distinctive, professional international HR practice and knowledge platform, with a particular focus on Bhutan, Gelephu Mindfulness City (GMC) and the evolving Asian economy.
 
-The website should establish Danielle Leenders as a credible international HR professional, potential business partner and contributor to the development of Bhutan's employment and human capital ecosystem.
+Position Mindful HR Bhutan by Click2HR as a practice in its own right, with the potential to grow into an established organisation with a team, integrated capabilities and meaningful partnerships. Lead with our purpose, philosophy, expertise and potential contribution to businesses, people and Bhutan's employment and human capital ecosystem, rather than a personal brand or founder-led consultancy. Do not imply that future capabilities, partnerships or a local presence already exist.
 
 The objective is not simply to sell HR services. It is to establish credibility, communicate a distinctive philosophy, share knowledge, develop relationships and create future commercial opportunities.
 
-The specific Bhutan-based commercial offering is still evolving. The website should reflect this honestly while communicating the established international expertise of Danielle and Click2HR.
+The specific Bhutan-based commercial offering is still evolving. The website should reflect this honestly while communicating Click2HR's established international expertise, including the experience of Danielle Leenders.
 
 ## 2. Brand identity and positioning
 
@@ -40,9 +40,11 @@ Bhutan is our particular focus and inspiration. Singapore is our established pro
 
 The brand should be able to evolve beyond GMC without losing its distinctive connection to Bhutan.
 
-## 3. Danielle's unique positioning
+Use collective language ('we', 'our') when representing the practice. Communicate quiet confidence, humility, professionalism and a genuine willingness to learn and contribute. Avoid self-promotional or self-centred messaging and claims of superiority. Our ambition is to build an organisation that can grow beyond any one individual, while respecting Bhutan's own knowledge, culture and development priorities.
 
-Danielle's personal and professional profile is a central differentiator and should feature prominently throughout the website.
+## 3. Professional credibility and Danielle's experience
+
+Danielle's personal and professional experience is an important source of credibility for the practice, not its primary brand identity. Present it selectively in support of the practice's capabilities; reserve her full biography and personal photograph for the About section/page or other appropriate, proportionate contexts. Neither her portrait nor her biography should dominate the homepage, and her portrait should not appear in the homepage hero.
 
 Relevant aspects include:
 
@@ -78,7 +80,7 @@ The website should communicate the following beliefs:
 
 Where appropriate, demonstrate these beliefs through Danielle's own experience of employing and developing people in different countries, including through remote working arrangements.
 
-Do not portray Danielle as someone arriving in Bhutan to teach others how to do things. The positioning should communicate a genuine desire to contribute international experience while learning from Bhutan's own knowledge, culture and philosophy.
+Do not portray Danielle or the practice as arriving in Bhutan to teach others how to do things. The positioning should communicate a genuine desire to contribute international experience while learning from Bhutan's own knowledge, culture and philosophy.
 
 ## 5. Commercial service positioning
 
@@ -88,48 +90,38 @@ The preferred commercial concept is:
 
 **HR Department as a Service**
 
-Supporting businesses through an integrated and scalable HR function rather than simply selling the time of an individual consultant.
+Supporting businesses through an integrated and scalable local HR function that works alongside and connects with the client's existing group or regional HR team. The focus is on businesses that lack local HR expertise, capacity or resources, not on replacing established corporate HR functions.
 
-A possible supporting statement is:
+**Your local HR function, connected to your wider HR team.**
 
-**Your HR department, without having to build one.**
+The model has three interconnected areas describing what we do:
 
-The approach should combine HR leadership, operational delivery, specialist expertise, technology and coordination.
+### Establish — HR Foundations & Localisation
 
-Present capabilities through four interconnected areas:
+- Local employment frameworks, contracts and policies.
+- Adapting global HR standards to local requirements, culture and practices.
+- HR foundations, organisational foundations, processes and systems.
 
-### HR Foundations
+### Operate — HR & Payroll Delivery
 
-- Employment frameworks.
-- Employment contracts and policies.
-- HR processes and systems.
-- Organisational foundations.
-- Country-specific employment considerations.
+- Employee lifecycle management, administration and ongoing HR operations.
+- Payroll coordination and provider management, with payroll explicitly part of the commercial proposition.
+- Employee relations, ongoing compliance, operational management guidance and HR systems.
 
-### HR Operations
+### Develop — People & Practices
 
-- Employee lifecycle management.
-- Payroll coordination.
-- Employee administration.
-- HR systems and infrastructure.
-- Ongoing compliance and operational support.
+- Workforce planning, recruitment and onboarding.
+- Local talent development, career architecture, knowledge transfer and succession.
+- Manager support, organisational development and continuous improvement of people practices.
+- Corporate happiness and GNH-inspired employment practices are emerging areas of exploration, particularly in Bhutan. Distinguish these from established international HR expertise.
 
-### Talent and Development
+### Horizontal enabler — HR Engineering
 
-- Workforce planning.
-- Recruitment and onboarding.
-- Talent development.
-- Career architecture.
-- Local capability building.
-- Knowledge transfer and succession.
+HR Engineering describes how we enable efficient, scalable and connected delivery across all three capability areas. It encompasses designing, building, implementing, connecting, automating and continuously improving HR infrastructure, systems, processes and workflows. Future AI-enabled solutions and new technology capabilities should be clearly identified as developing areas. Do not imply that bespoke products or Bhutan-specific systems are already available if they are not.
 
-### HR Leadership and Business Partnering
+### Guiding principles — Culture · Compliance · Care
 
-- Management guidance.
-- Employee relations.
-- Organisational development.
-- People-related business decisions.
-- Continuous improvement of HR practices.
+These principles guide every capability and the way HR Engineering enables it. Present the model as one integrated HR function, not a catalogue of disconnected consulting services or a fourth service pillar for HR Engineering.
 
 The emphasis should be on ownership, continuity, proactive support and practical execution rather than hourly rates, individual tasks or fractional working arrangements.
 
@@ -167,7 +159,7 @@ The website should appeal to:
 
 - International businesses exploring opportunities in Bhutan and GMC.
 - Companies establishing or growing operations in Asia.
-- Businesses without an established regional or internal HR department.
+- Businesses with existing HR teams that lack local HR expertise, operational capacity or resources in particular markets.
 - Investors and entrepreneurs.
 - Bhutanese businesses interested in international HR expertise.
 - Economic development and employment ecosystem stakeholders.
@@ -176,139 +168,50 @@ The website should appeal to:
 
 The website should communicate commercial credibility while remaining welcoming to people interested in exchanging ideas or developing partnerships.
 
-## 8. Proposed website structure
+## 8. Simplified website structure
 
-Develop towards the following navigation structure:
+For now, maintain a primarily one-page website at gmchr.com, supported only by the existing detailed About Danielle biography page (about.html). Do not create separate service, Bhutan & GMC, or Insights pages at this stage. Additional pages and an editorial knowledge hub can be introduced as the practice, commercial proposition and original content mature.
 
-- Home
-- Our Approach
-- Bhutan & GMC
-- Insights
-- About
-- Connect
+### Homepage — required order
 
-The structure can evolve as the website develops. Do not add empty pages simply to complete the navigation.
+1. Hero: approved tagline and concise practice positioning.
+2. Introduction to Mindful HR Bhutan.
+3. HR Department as a Service, including Establish, Operate, Develop and the horizontal HR Engineering layer.
+4. Our Principles — Culture, Compliance and Care.
+5. Why Bhutan & GMC.
+6. About Us — established Click2HR experience and capabilities, with a proportionate introduction to Danielle and a link to her detailed biography.
+7. Connect — an invitation to business conversations, knowledge exchange and future collaboration.
+8. Footer — Click2HR link, Singapore-based positioning and the independent advisory disclaimer.
 
-### Homepage
+### Navigation and connections
 
-Recommended content flow:
+Use a compact sticky navigation header on desktop, and an accessible expandable menu on mobile. Provide direct scroll links to the homepage sections: the brand links to Home (hero), Our Practice, HR Services, Principles, Bhutan & GMC, About Us and Connect. Ensure links land below the sticky header; the mobile menu should close after selecting a section and support keyboard operation. The detailed biography can retain its existing content while its header/footer links return to the matching homepage anchors.
 
-1. Hero section with the main tagline and concise positioning statement.
-2. Introduction to our philosophy and the connection between businesses, people and cultures.
-3. Introduction to Danielle and her international experience.
-4. HR Department as a Service.
-5. Why Bhutan and Gelephu Mindfulness City.
-6. Culture, Compliance and Care.
-7. Featured insights, once relevant content is available.
-8. Invitation to connect.
+Link the established website https://click2hr.com/ through the “by Click2HR” branding, the About Us section and the footer. The brand and the Click2HR link are separate targets.
 
-The hero should communicate a broader vision than helping companies complete their initial HR setup in GMC.
+Remove the existing GMC Launch Package and legacy FAQ sections from the one-page structure rather than replacing them with unconfirmed offerings. Retain the previously approved hero, practice introduction and HR Department as a Service sections unchanged unless separately approved.
 
-The existing headline about opening in Gelephu and having people ready may be repurposed for a relevant future article or service page.
+### Our Principles
 
-### Our Approach
+Explain Culture, Compliance and Care as guiding principles across the practice, not as products. Keep the language practical, respectful and commercially grounded.
 
-Explain the HR Department as a Service concept, core capabilities and the practical application of Culture, Compliance and Care.
+### Why Bhutan & GMC
 
-Demonstrate how international HR leadership and everyday operational execution work together.
+Explain why Bhutan and GMC are important to the practice and how our international HR experience could contribute, while acknowledging the importance of learning from Bhutan. Distinguish verified developments, informed perspectives and future possibilities. Avoid asserting operational capabilities, legal advice or local presence that have not been established.
 
-Avoid presenting the practice as a list of disconnected services.
+### About Us and supplementary biography
 
-### Bhutan & GMC
+Lead the homepage About Us section with Click2HR's established international capabilities, then introduce Danielle proportionately. Link to the existing detailed About Danielle page and to Click2HR's established website. Retain the detailed biography and its photographs. Future biography refinements, including removing the decorative diamond symbols and textile ornaments, are subject to separate visual review and approval.
 
-Explain why Bhutan and GMC are important to Danielle and how her international HR experience may contribute.
-
-Include areas of interest, relevant insights and emerging opportunities.
-
-Maintain a distinction between verified developments, informed perspectives and future possibilities.
-
-### About Danielle
-
-Retain the existing personal photograph and centred portrait layout.
-
-Remove the decorative diamond symbols and textile ornaments currently positioned on either side of the portrait.
-
-Keep the area surrounding the portrait elegant, clean and understated.
-
-Preserve the substance of Danielle's existing biography, but improve its structure and readability.
-
-Suggested chapters:
-
-- A life between cultures.
-- From international HR leadership to entrepreneurship.
-- What I believe about business and opportunity.
-- Why Bhutan.
-- How I hope to contribute.
-
-Consider using first-person language where appropriate to create a more authentic personal connection.
-
-Avoid repeating the same professional or philosophical statements throughout the page.
-
-### Personal beliefs and wishes
-
-Explore a separate visual section inspired by Bhutanese prayer flags, representing Danielle's guiding beliefs and wishes.
-
-Possible messages include:
-
-- Talent is everywhere. Opportunity should be too.
-- May businesses create meaningful opportunities.
-- May commercial success and human wellbeing go hand in hand.
-- May international expansion strengthen connections between people and cultures.
-- Culture. Compliance. Care.
-
-This should be an original, understated and culturally respectful interpretation.
-
-Do not reproduce sacred religious inscriptions or commercially repurpose religious symbols without appropriate understanding.
-
-Present a visual preview of this concept before implementing it.
-
-### Insights
-
-Develop an editorial knowledge hub that can grow gradually over time.
-
-Suggested content categories:
-
-- Doing Business in Bhutan and GMC.
-- International HR and Cross-Border Employment.
-- Talent and Opportunity.
-- Mindful Employment and Responsible Development.
-- HR Infrastructure and Technology.
-- Bhutan and the Emerging Asian Economy.
-
-Potential initial article topics:
-
-- Why GMC needs HR infrastructure, not just employment legislation.
-- Progressive localisation of human capital.
-- Creating international career opportunities for Bhutanese talent.
-- What payroll and HR infrastructure could look like in GMC.
-- Measuring outcomes rather than paperwork.
-- Translating Gross National Happiness into workplace practices.
-- Lessons between Singapore and emerging international business destinations.
-
-Do not create fictional articles, unsupported claims or placeholder content presented as completed work.
-
-Articles discussing legislation, regulations or official developments must distinguish verified information from personal interpretation and recommendations.
+Preserve the earlier plan for personal beliefs and wishes as a future original, culturally respectful prayer-flag-inspired section, not a requirement for the one-page homepage now. Do not reproduce sacred inscriptions or commercially repurpose religious symbols without appropriate understanding.
 
 ### Connect
 
-Invite a range of conversations, not only potential sales enquiries.
+Invite business enquiries, partnerships, knowledge exchange, professional networking and ecosystem collaboration. A contact CTA must accurately describe its function; use an email invitation unless an actual booking process is available.
 
-Possible positioning:
+### Future content (deferred)
 
-**Let's explore what we can build together.**
-
-Whether you are exploring business opportunities in Bhutan, establishing an international team or contributing to the development of GMC's employment ecosystem, we would love to connect.
-
-Potential reasons to connect include:
-
-- Business enquiries.
-- Partnerships.
-- Knowledge exchange.
-- Ecosystem development.
-- Professional networking.
-- Collaboration opportunities.
-
-Ensure that buttons accurately describe their functionality. A booking button should lead to an actual booking process rather than simply opening an email.
+When original content and the offering mature, consider separate Our Approach, Bhutan & GMC and Insights pages. Potential topics include business and employment in GMC, cross-border HR, talent and opportunity, responsible development, HR infrastructure and technology, progressive localisation, payroll infrastructure, outcome-based employment practices, GNH-inspired employment, and lessons between Singapore and emerging international business destinations. Do not create empty pages or fictional articles. Verify legislation and official developments and clearly distinguish them from perspectives and recommendations.
 
 ## 9. Visual identity and design requirements
 
@@ -347,13 +250,13 @@ It should resemble a sophisticated boutique international HR practice rather tha
 
 ### Photography and imagery
 
-Use authentic imagery where possible.
+Use authentic imagery where possible. In the homepage hero, choose authentic Bhutanese photography that reflects the country's culture, heritage or contemporary life; do not use a founder portrait or an image that makes the practice appear to be a personal brand.
 
 Balance traditional Bhutanese architecture, landscapes and cultural elements with photographs of people, economic development, contemporary life and international business.
 
 Photography should communicate the connection between Bhutanese heritage and future opportunities.
 
-Retain Danielle's existing personal photograph unless she specifically requests a replacement.
+Retain Danielle's existing personal photograph in her biography/About content unless she specifically requests a replacement; it must not dominate the homepage or appear in the hero.
 
 Do not alter Danielle's appearance without explicit permission.
 
@@ -365,7 +268,7 @@ Maintain the calm editorial character while making the content easier to navigat
 
 - Use clear visual hierarchy.
 - Break longer content into meaningful chapters.
-- Bring founder credibility earlier into the homepage.
+- Lead with the practice's purpose, philosophy and capabilities; introduce Danielle's credentials proportionately as supporting credibility after the practice has been established.
 - Avoid unnecessary repetition.
 - Reduce excessive vertical spacing where appropriate.
 - Use visual elements to communicate meaningful information rather than simply decorating the page.
@@ -373,7 +276,7 @@ Maintain the calm editorial character while making the content easier to navigat
 
 ## 10. Content and factual integrity
 
-All content must use British English and maintain a warm, professional and commercially grounded tone.
+All content must use British English and maintain a warm, professional and commercially grounded tone, conveying quiet confidence, humility and a willingness to learn and contribute. Use collective language for the practice; avoid self-promotional messaging.
 
 Do not invent:
 
@@ -388,7 +291,7 @@ Do not invent:
 - Delivery timelines.
 - Official affiliations.
 
-Remove the current unsupported “Most chosen” label from the GMC Launch Package.
+Remove the existing GMC Launch Package and its unsupported “Most chosen” claim from the homepage; do not introduce a replacement commercial package until the proposition is established.
 
 Remove or revise unconfirmed promises regarding GMC-specific hiring, compliance, payroll and delivery timelines.
 
@@ -446,38 +349,21 @@ Do not publish, commit changes to the live branch or trigger deployment without 
 
 Approval of the overarching website direction does not constitute approval of individual website changes.
 
-## 13. Implementation priorities
+## 13. Simplified implementation priorities
 
-Develop the website progressively rather than implementing everything at once.
+### Phase 1 — One-page homepage
 
-### Phase 1 — Positioning and homepage
+The approved hero, practice introduction and integrated HR Department as a Service model are complete and should be retained unchanged. Complete the remaining homepage sections in the required order: Our Principles, Why Bhutan & GMC, About Us, Connect and Footer. Replace legacy launch-package and FAQ content. Implement compact sticky anchor-based navigation and an accessible mobile menu. Link the existing Click2HR website through the branding, About Us and footer. Keep the existing detailed biography as a supplementary page and update only its navigation/branding links as needed to keep them functional.
 
-- Update the homepage hero and tagline.
-- Reposition the services around HR Department as a Service.
-- Remove premature claims and unsupported commercial offerings.
-- Introduce the founder's credibility earlier.
-- Align branding across existing pages.
-- Improve the desktop and mobile experience.
+Preview each change privately and obtain explicit approval before publishing. Draft wording for remaining sections must not be treated as approved merely because the layout and structure are approved.
 
-### Phase 2 — Personal brand and philosophy
+### Phase 2 — Refinement of the supplementary biography (optional)
 
-- Refine the About page.
-- Remove the decorative elements on either side of the existing portrait.
-- Introduce the personal beliefs and wishes section.
-- Strengthen the connection between Danielle's experience, personal philosophy and Bhutan ambitions.
+Refine the biography and personal philosophy only where useful, including earlier agreed visual simplifications and any original prayer-flag-inspired treatment, with separate approval. Do not make the personal biography the focus of the homepage.
 
-### Phase 3 — Knowledge and ecosystem development
+### Phase 3 — Future growth (deferred)
 
-- Develop the Bhutan & GMC section.
-- Introduce Insights as original content becomes available.
-- Create opportunities for professional connections and collaboration.
-- Establish the website as an evolving knowledge resource.
-
-### Phase 4 — Commercial development
-
-As the Bhutan ecosystem develops and capabilities become clearer, introduce specific services, partnerships, products and engagement models.
-
-Do not rush to define the commercial offering before the actual market needs and practical delivery requirements are understood.
+Introduce separate service, Bhutan & GMC or Insights pages only once the commercial offering, original content and ecosystem relationships warrant them. Develop additional specific services, partnerships, products and engagement models as actual needs and capabilities become clear.
 
 ## 14. Guiding development principle
 
@@ -487,4 +373,5 @@ Build relationships before trying to sell services.
 
 Communicate a clear philosophy supported by practical international experience.
 
-The website should evolve alongside Danielle's knowledge, relationships and involvement in Bhutan and the wider Asian business ecosystem.
+The website should evolve alongside the practice's developing knowledge, team, capabilities, relationships and involvement in Bhutan and the wider Asian business ecosystem, without implying that future capabilities or partnerships are already established.
+
