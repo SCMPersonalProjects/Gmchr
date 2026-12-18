@@ -208,7 +208,7 @@ The website should communicate commercial credibility while remaining welcoming 
 
 ## 8. Simplified website structure
 
-For now, maintain a primarily one-page website at gmchr.com, supported only by the existing detailed About Danielle biography page (about.html). Do not create separate service, Bhutan & GMC, or Insights pages at this stage. Additional pages and an editorial knowledge hub can be introduced as the practice, commercial proposition and original content mature.
+Maintain a primarily one-page website at gmchr.com with the detailed About Danielle biography (about.html) and a dedicated Bhutan & GMC introduction (bhutan-gmc.html). Keep the homepage concise, and link its Why Bhutan & GMC section to the detailed page. Separate service and Insights pages remain deferred.
 
 ### Homepage — required order
 
@@ -255,7 +255,7 @@ Retain Cormorant Garamond and Jost, the established earth-brown, maroon, gold an
 
 ### Why Bhutan & GMC
 
-Explain why Bhutan and GMC are important to the practice and how our international HR experience could contribute, while acknowledging the importance of learning from Bhutan. Distinguish verified developments, informed perspectives and future possibilities. Avoid asserting operational capabilities, legal advice or local presence that have not been established.
+Explain why Bhutan and GMC are important to the practice and how our international HR experience could contribute, while acknowledging the importance of learning from Bhutan. Distinguish verified developments, informed perspectives and future possibilities. Avoid asserting operational capabilities, legal advice or local presence that have not been established. The supplementary Bhutan & GMC page should communicate the scale and long-term nation-building vision, international business momentum, governance and tax framework, human capital and diaspora, and the practical considerations of working, living and building in GMC. Distinguish announced plans, conditional approvals, active licences and demonstrable operations. Do not imply that highlighted organisations are our clients, partners or endorsers. Every time-sensitive item must be presented as of the last-reviewed date (18 December 2026 for the first draft), with official source links and appropriately qualified statements. Clearly distinguish existing services from planned development; confirm image reuse rights before publication. Connect naturally to our local HR, payroll, talent and HR Engineering ambitions, distinguishing established Click2HR capability from emerging GMC delivery.
 
 ### About Us and supplementary biography
 
@@ -421,7 +421,7 @@ Refine the biography and personal philosophy only where useful, including earlie
 
 ### Phase 3 — Future growth (deferred)
 
-Introduce separate service, Bhutan & GMC or Insights pages only once the commercial offering, original content and ecosystem relationships warrant them. Develop additional specific services, partnerships, products and engagement models as actual needs and capabilities become clear.
+Introduce separate service or Insights pages only once the commercial offering, original content and ecosystem relationships warrant them. The dedicated Bhutan & GMC introduction has been approved; link to official concept galleries until public reproduction rights are confirmed. Develop additional specific services, partnerships, products and engagement models as actual needs and capabilities become clear.
 
 ## 14. Guiding development principle
 
