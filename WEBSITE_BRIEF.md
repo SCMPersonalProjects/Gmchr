@@ -82,6 +82,44 @@ Where appropriate, demonstrate these beliefs through Danielle's own experience o
 
 Do not portray Danielle or the practice as arriving in Bhutan to teach others how to do things. The positioning should communicate a genuine desire to contribute international experience while learning from Bhutan's own knowledge, culture and philosophy.
 
+### Enduring Click2HR brand principles — Culture, Compliance and Care
+
+These three principles are an established part of Click2HR's professional philosophy, developed before our interest in Bhutan and GMC. They are not marketing concepts created specifically for Bhutan. All three principles are interconnected and equally important. They inform future content, service development, technology solutions and thought leadership.
+
+**Culture encompasses:**
+
+- Bridging headquarters culture, organisational culture and local market cultures.
+- Understanding local traditions, history, social expectations and communication styles.
+- Localising global policies and practices without losing their original intention.
+- Creating mutual understanding rather than expecting one side to assimilate.
+- Strengthening relationships between people, countries and cultures through responsible international business expansion.
+
+**Compliance encompasses:**
+
+- Protecting businesses, employees and organisational reputation.
+- Respecting the markets and employment frameworks in which businesses operate.
+- Recognising that employment legislation reflects a society's history, values and expectations.
+- Understanding the intention behind employment requirements, rather than simply following rules.
+- Embedding compliance into systems, processes, technology and daily operations.
+- Preventing problems rather than reacting to them.
+- Avoiding unnecessary bureaucracy.
+- Recognising that the legal minimum is not automatically the standard of good employment.
+
+**Care encompasses:**
+
+- Treating our clients' businesses and their employees as we would our own.
+- Taking ownership and exercising sound professional judgement.
+- Supporting managers through difficult people decisions.
+- Treating employees with fairness, dignity and respect.
+- Maintaining a balance between human considerations and commercial realities.
+- Creating meaningful employment and career development opportunities.
+- Developing local talent and supporting knowledge transfer.
+- Contributing to positive outcomes for the communities in which businesses operate.
+
+Care does not mean avoiding difficult decisions or prioritising employees at the expense of the business. It means approaching decisions responsibly, professionally and humanely.
+
+**Protect the business. Respect the human.**
+
 ## 5. Commercial service positioning
 
 Move away from positioning Click2HR primarily as a fractional HR consultancy or provider of ad-hoc HR services.
@@ -193,7 +231,27 @@ Remove the existing GMC Launch Package and legacy FAQ sections from the one-page
 
 ### Our Principles
 
-Explain Culture, Compliance and Care as guiding principles across the practice, not as products. Keep the language practical, respectful and commercially grounded.
+Explain Culture, Compliance and Care as equal, interconnected guiding principles across the practice, not as products or a philosophy created specifically for Bhutan. The fuller interpretation in section 4 is an enduring internal brand guide; display only the following concise wording on the homepage:
+
+**Culture. Compliance. Care.**
+
+Three interconnected principles guiding everything we do.
+
+**Culture — Understand the context.**
+
+We bridge organisational cultures, global expectations and local realities. By understanding the values, traditions and ways of working that shape each market, we help businesses operate effectively across borders while strengthening mutual understanding and respect.
+
+**Compliance — Protect and respect.**
+
+We protect businesses and their people by respecting the employment frameworks of the markets in which they operate. We translate requirements into practical, sustainable systems and everyday practices, making compliance an integral part of good business rather than a bureaucratic exercise.
+
+**Care — Take ownership. Create opportunity.**
+
+We care for our clients' businesses and their people as we would our own. We take responsibility, exercise sound judgement and approach employment decisions with fairness and dignity, believing that business growth should create meaningful opportunities for people and communities.
+
+**Protect the business. Respect the human.**
+
+Retain Cormorant Garamond and Jost, the established earth-brown, maroon, gold and ivory palette, and the elegant Bhutanese-inspired visual identity. Use restrained typography and spacing rather than generic corporate icons, unnecessary decorative symbols or religious imagery used purely for decoration. Consider dark earth-brown or maroon backgrounds with understated gold accents. Preview two or three visual directions on desktop and mobile and obtain explicit approval before publishing.
 
 ### Why Bhutan & GMC
 
