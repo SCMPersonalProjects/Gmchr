@@ -394,6 +394,16 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
 @media(max-width:360px){#about .team-about-inner{padding-left:18px;padding-right:18px}#about .team-about-leadership{grid-template-columns:80px minmax(0,1fr);column-gap:13px}#about .team-about-portrait{width:80px}#about .team-about-quote{font-size:31px}}
 
 </style>
+<style>
+#contact .connect-actions{display:flex;justify-content:center;align-items:stretch;gap:12px;flex-wrap:wrap;margin:0 auto;max-width:100%}
+#contact .connect-actions .one-button{min-height:48px;padding:13px 22px;font-size:14px;letter-spacing:.02em;border:1px solid #7B2D26;text-align:center}
+#contact .connect-actions .connect-linkedin{background:transparent;color:#7B2D26}
+#contact .connect-actions .connect-linkedin:hover{background:#EAE0D0}
+#contact a:focus-visible{outline:2px solid #7B2D26;outline-offset:4px}
+#contact .connect-website{font-size:14px;margin:12px 0 0}
+#contact .connect-website a{color:#7B2D26;text-underline-offset:4px}
+@media(max-width:540px){#contact .connect-actions{flex-direction:column;width:min(100%,320px);gap:10px}#contact .connect-actions .one-button{width:100%;white-space:normal}}
+</style>
 </head>
 <body>
 <div style="font-family: Jost, system-ui, sans-serif; color: #2B211C; background: #FAF6EE; min-height: 100vh">
@@ -470,7 +480,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
       <p class="team-about-bio">With 17 years of international HR experience across Europe and Asia-Pacific, Danielle brings a multicultural perspective and hands-on professional judgement to our work.</p>
       <div class="team-about-person-links">
         <a class="team-about-text" href="about.html">Read Danielle's story</a>
-        <a class="team-about-text" href="https://sg.linkedin.com/in/danielle-leendershr" target="_blank" rel="noopener noreferrer">Danielle on LinkedIn</a>
+        <a class="team-about-text" href="https://www.linkedin.com/in/danielle-leendershr/" target="_blank" rel="noopener noreferrer">Danielle on LinkedIn</a>
       </div>
     </aside>
   </div>
@@ -479,8 +489,11 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
 <section id="contact" class="one-section" aria-labelledby="connect-heading"><div class="one-inner">
 <h2 class="one-title" id="connect-heading">Let's explore what we can <em>build together.</em></h2>
 <p class="one-body">Whether you are exploring business opportunities in Bhutan, building an international team, or interested in sharing knowledge and developing partnerships, we would love to connect.</p>
-<a class="one-button" href="mailto:contact@click2hr.com">Connect with us</a>
-<p class="one-email"><a href="mailto:contact@click2hr.com">contact@click2hr.com</a></p>
+<div class="connect-actions" aria-label="Contact options">
+<a class="one-button" href="mailto:contact@click2hr.com">Email us</a>
+<a class="one-button connect-linkedin" href="https://www.linkedin.com/in/danielle-leendershr/" target="_blank" rel="noopener noreferrer">Connect with Danielle on LinkedIn</a>
+</div>
+<p class="connect-website"><a href="https://click2hr.com/" target="_blank" rel="noopener noreferrer">Visit Click2HR</a></p>
 </div></section>
 
 <footer class="site-footer"><div class="site-footer-inner"><div><p class="site-footer-name">Mindful HR Bhutan · <a href="https://click2hr.com/" target="_blank" rel="noopener noreferrer" aria-label="by Click2HR, visit the Click2HR website (opens in a new tab)">by Click2HR</a></p><p>Singapore-based international HR practice, with a particular focus on Bhutan.</p></div><p class="site-footer-independent">Independent HR advisory, not affiliated with the Gelephu Mindfulness City Authority.</p></div></footer>
