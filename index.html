@@ -348,6 +348,52 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
 @media(max-width:360px){#principles .cc-inner{padding-left:18px;padding-right:18px}}
 
 </style>
+<style>
+#about.team-about{background:#FAF6EE;color:#2B211C;border-top:1px solid #D8CBB5}
+#about .team-about-inner{max-width:1200px;margin:0 auto;padding:66px 40px 71px;display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,.72fr);gap:68px;align-items:start;box-sizing:content-box}
+#about .team-about-practice{min-width:0}
+#about .team-about-kicker,#about .team-about-label{font:500 11px/1.5 Jost,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.17em;color:#7B2D26;margin:0 0 13px}
+#about .team-about-practice h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:-.022em;font-size:clamp(42px,4.7vw,62px);margin:0;color:#2B211C}
+#about .team-about-practice h2 em{font-weight:400;color:#7B2D26}
+#about .team-about-lead{font:400 19px/1.6 Jost,system-ui,sans-serif;color:#2B211C;max-width:720px;margin:18px 0 0}
+#about .team-about-lead strong{font-weight:500;color:#7B2D26}
+#about .team-about-body{font:400 16px/1.7 Jost,system-ui,sans-serif;color:#5A4D44;max-width:730px;margin:13px 0 0}
+#about .team-about-belief{margin-top:24px;padding:20px 22px 22px;background:#F3ECDF;border-left:2px solid #C8902E}
+#about .team-about-quote{font:400 clamp(29px,3.3vw,42px)/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:-.013em;color:#7B2D26;margin:0;font-style:normal}
+#about .team-about-belief .team-about-body{margin-top:12px}
+#about .team-about-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;margin-top:22px}
+#about .team-about-primary{display:inline-flex;align-items:center;justify-content:center;background:#7B2D26;color:#FAF6EE;padding:12px 19px;min-height:44px;font:500 14px/1.4 Jost,system-ui,sans-serif;text-decoration:none}
+#about .team-about-primary:hover{background:#5A1F1A}
+#about .team-about-text{font:500 14px/1.45 Jost,system-ui,sans-serif;color:#7B2D26;text-decoration:underline;text-underline-offset:4px;padding:8px 0;display:inline-block}
+#about .team-about-leadership{min-width:0;border-left:1px solid #D8CBB5;padding:3px 0 0 30px}
+#about .team-about-label{margin-bottom:15px}
+#about .team-about-portrait{display:block;width:150px;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;margin:0 0 15px}
+#about .team-about-leadership h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:400;line-height:1.1;color:#7B2D26;margin:0}
+#about .team-about-role{font:500 14px/1.5 Jost,system-ui,sans-serif;color:#2B211C;margin:6px 0 0}
+#about .team-about-bio{font:400 15px/1.65 Jost,system-ui,sans-serif;color:#5A4D44;margin:12px 0 0;max-width:350px}
+#about .team-about-person-links{display:flex;align-items:flex-start;flex-direction:column;gap:0;margin-top:8px}
+#about.team-about a:focus-visible{outline:2px solid #C8902E;outline-offset:4px}
+@media(max-width:1000px){#about .team-about-inner{gap:43px;padding:54px 30px 61px}#about .team-about-leadership{padding-left:24px}}
+@media(max-width:760px){
+#about .team-about-inner{grid-template-columns:minmax(0,1fr);gap:32px;padding:45px 24px 49px}
+#about .team-about-practice h2{font-size:clamp(39px,10.4vw,49px)}
+#about .team-about-lead{font-size:18px;margin-top:14px}
+#about .team-about-body{font-size:16px;line-height:1.63}
+#about .team-about-belief{padding:18px 18px 20px;margin-top:22px}
+#about .team-about-quote{font-size:35px}
+#about .team-about-links{gap:7px 20px;margin-top:19px}
+#about .team-about-leadership{border-left:0;border-top:1px solid #D8CBB5;padding:23px 0 0;display:grid;grid-template-columns:94px minmax(0,1fr);column-gap:16px;row-gap:0;align-items:start}
+#about .team-about-label{grid-column:1/-1;margin-bottom:13px}
+#about .team-about-portrait{grid-column:1;grid-row:2/6;width:94px;margin:0}
+#about .team-about-leadership h3{font-size:29px;grid-column:2;margin:0}
+#about .team-about-role,#about .team-about-bio,#about .team-about-person-links{grid-column:2}
+#about .team-about-bio{font-size:14px;margin-top:9px}
+#about .team-about-person-links{margin-top:7px}
+#about .team-about-person-links .team-about-text{font-size:13px}
+}
+@media(max-width:360px){#about .team-about-inner{padding-left:18px;padding-right:18px}#about .team-about-leadership{grid-template-columns:80px minmax(0,1fr);column-gap:13px}#about .team-about-portrait{width:80px}#about .team-about-quote{font-size:31px}}
+
+</style>
 </head>
 <body>
 <div style="font-family: Jost, system-ui, sans-serif; color: #2B211C; background: #FAF6EE; min-height: 100vh">
@@ -401,13 +447,35 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
 <figure class="one-image"><img src="assets/shrine.jpg" alt="Traditional Bhutanese shrine with whitewashed walls and painted Buddha panels" loading="lazy"></figure>
 </div></section>
 
-<section id="about" class="one-section" aria-labelledby="about-heading"><div class="one-inner">
-<div><h2 class="one-title" id="about-heading">About Us</h2>
-<p class="one-body">Mindful HR Bhutan is an initiative of Click2HR, an established Singapore-based international HR practice.</p>
-<p class="one-body">Our experience spans international business expansion, HR foundations and operations, employment compliance, people development and practical HR leadership. We support existing HR teams with the local knowledge and capacity they need across markets.</p>
-<a class="one-text-link" href="https://click2hr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Click2HR (opens in a new tab)">Visit Click2HR</a></div>
-<aside class="one-about-person" aria-label="About Danielle Leenders"><img src="assets/danielle.jpg" alt="Danielle Leenders in Bhutanese attire" loading="lazy"><div><h3>Danielle Leenders</h3><p>Founder and Managing Director, Click2HR. Danielle brings 17 years of international HR experience across Europe and Asia-Pacific, and a personal interest in Bhutan.</p><a href="about.html">Read Danielle’s story</a></div></aside>
-</div></section>
+<section id="about" class="one-section team-about" aria-labelledby="about-heading">
+  <div class="team-about-inner">
+    <div class="team-about-practice">
+      <p class="team-about-kicker">About us</p>
+      <h2 id="about-heading">A business built <em>across cultures.</em></h2>
+      <p class="team-about-lead">Mindful HR Bhutan is an initiative of <strong>Click2HR</strong>, a Singapore-based international HR practice with a distributed team across Southeast Asia.</p>
+      <p class="team-about-body">We combine international HR expertise with regional and local operational capabilities. Working across cultures and borders, we use technology to connect our work, collaborate effectively and deliver practical HR support alongside our clients' existing teams.</p>
+      <div class="team-about-belief">
+        <p class="team-about-quote">Talent is everywhere.<br>Opportunity is not.</p>
+        <p class="team-about-body">Our own team reflects this belief. Through remote collaboration, continuous learning and professional development, we aim to create meaningful careers beyond traditional economic centres, giving people room to grow their capabilities and take ownership.</p>
+      </div>
+      <div class="team-about-links" aria-label="Learn more about Click2HR">
+        <a class="team-about-primary" href="https://click2hr.com/" target="_blank" rel="noopener noreferrer">Visit Click2HR</a>
+        <a class="team-about-text" href="https://sg.linkedin.com/company/click2hr" target="_blank" rel="noopener noreferrer">Click2HR on LinkedIn</a>
+      </div>
+    </div>
+    <aside class="team-about-leadership" aria-labelledby="team-leader-name">
+      <p class="team-about-label">Our leadership</p>
+      <img class="team-about-portrait" src="assets/danielle.jpg" alt="Danielle Leenders wearing traditional Bhutanese attire" width="240" height="300" loading="lazy">
+      <h3 id="team-leader-name">Danielle Leenders</h3>
+      <p class="team-about-role">Founder &amp; Managing Director, Click2HR</p>
+      <p class="team-about-bio">With 17 years of international HR experience across Europe and Asia-Pacific, Danielle brings a multicultural perspective and hands-on professional judgement to our work.</p>
+      <div class="team-about-person-links">
+        <a class="team-about-text" href="about.html">Read Danielle's story</a>
+        <a class="team-about-text" href="https://sg.linkedin.com/in/danielle-leendershr" target="_blank" rel="noopener noreferrer">Danielle on LinkedIn</a>
+      </div>
+    </aside>
+  </div>
+</section>
 
 <section id="contact" class="one-section" aria-labelledby="connect-heading"><div class="one-inner">
 <h2 class="one-title" id="connect-heading">Let's explore what we can <em>build together.</em></h2>
