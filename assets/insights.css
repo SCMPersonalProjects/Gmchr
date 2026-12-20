@@ -10,3 +10,36 @@
 @media(max-width:620px){.hero-feature figure,.direction-b .hero-feature figure{display:block;aspect-ratio:auto}.hero-feature img{position:static;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.hero-feature figure:has(figcaption) figcaption{position:static;background:transparent;padding:6px 10px}}
 
 .launch-topics{padding-bottom:56px}.launch-topics .chips{list-style:none;padding:0;margin:24px 0 0}.launch-topics .chip{cursor:default;display:inline-flex;align-items:center}.launch-topics h2{font-size:38px}
+
+/* Article 001 additions, reusable for source-faithful articles */
+.article-head .byline a{text-decoration:none;color:var(--ink)}
+.article-head .byline a:hover{text-decoration:underline;color:var(--wine)}
+.article-image .featured-photo img{width:100%;height:auto;aspect-ratio:16/9;max-height:none;object-fit:cover;object-position:50% 60%}
+.article-image figcaption{font-size:13px}
+.toc{max-height:calc(100vh - 122px);overflow:auto}
+.toc a{padding:7px 0}
+.prose h2{line-height:1.13}
+.country-facts{margin:22px 0 36px;padding:25px 26px 18px;background:#f1e9da;border-top:3px solid var(--gold)}
+.country-facts h3{margin:0 0 16px;color:var(--wine);font-size:33px}
+.country-facts dl{margin:0}
+.fact-row{display:grid;grid-template-columns:minmax(115px,34%) minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
+.fact-row dt{font-weight:500;color:var(--ink)}
+.fact-row dd{margin:0}
+.country-facts .fact-sources{margin:14px 0 0}
+.culture-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:25px 0 30px;align-items:start}
+.inline-photo img{width:100%;height:auto;object-fit:contain}
+.culture-photos .inline-photo img{height:340px;object-fit:cover}
+.inline-photo figcaption{font-size:13px;line-height:1.5;margin-top:8px}
+.market-photo{max-width:420px;margin:24px auto 30px}
+.source-list{font-size:16px;line-height:1.5;list-style:disc}
+.source-list li{padding:3px 0;margin-bottom:6px}
+.prose .overview-link{margin:23px 0;font-size:16px}
+.engagement .email{margin-bottom:4px}
+.refs h2{font-size:36px}
+.tags a{font-size:13px}
+@media(max-width:900px){.culture-photos .inline-photo img{height:270px}}
+@media(max-width:620px){.article-head h1{font-size:clamp(39px,10vw,46px)}.toc{max-height:none;overflow:visible}.country-facts{padding:19px 17px 15px}.fact-row{display:block;padding:10px 0;font-size:15px}.fact-row dt{margin:0 0 3px}.culture-photos{grid-template-columns:1fr;gap:18px}.culture-photos .inline-photo img{height:auto;max-height:410px;object-fit:contain;background:var(--cream)}.market-photo{max-width:100%}.article-image .featured-photo img{aspect-ratio:4/3}.refs h2{font-size:34px}}
+.culture-photos .inline-photo img{object-fit:contain;background:var(--cream)}
+
+.locator-map{margin:24px 0}.locator-map picture{display:block}.locator-map img{width:100%;height:auto;max-width:100%;object-fit:contain}
+
