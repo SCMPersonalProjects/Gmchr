@@ -10,8 +10,8 @@
 :is(#article-grid,#home-insights .project-home-grid) .card-copy>p:not(.eyebrow){font:400 15px/1.55 Jost,Arial,sans-serif;color:#5a4d44;margin:0 0 10px}
 :is(#article-grid,#home-insights .project-home-grid) .card-copy>.meta{margin-top:auto;font:400 13px/1.55 Jost,Arial,sans-serif;color:#5a4d44}
 @supports(grid-template-rows:subgrid){
- :is(#article-grid,#home-insights .project-home-grid)>.article-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
- :is(#article-grid,#home-insights .project-home-grid) .card-copy{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+ :is(#article-grid,#home-insights .project-home-grid)>.article-card{display:grid;grid-row:span 5;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;row-gap:0}
+ :is(#article-grid,#home-insights .project-home-grid) .card-copy{display:grid;grid-row:span 4;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;row-gap:0}
  :is(#article-grid,#home-insights .project-home-grid) .card-copy>.meta{align-self:end}
 }
 @media(min-width:1000px){
