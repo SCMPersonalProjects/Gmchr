@@ -43,3 +43,7 @@
 
 .locator-map{margin:24px 0}.locator-map picture{display:block}.locator-map img{width:100%;height:auto;max-width:100%;object-fit:contain}
 
+
+/* Shared Insights table grid */
+.prose table :is(th,td){border:1px solid #b6a58c}
+.prose table th[scope=col]{border-color:#cdb59c}

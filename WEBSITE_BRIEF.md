@@ -433,3 +433,10 @@ Communicate a clear philosophy supported by practical international experience.
 
 The website should evolve alongside the practice's developing knowledge, team, capabilities, relationships and involvement in Bhutan and the wider Asian business ecosystem, without implying that future capabilities or partnerships are already established.
 
+
+
+## Standing rules for every Insights publication
+
+- Give every article table a visible outer border and a single line between all rows and columns, including header cells. Use the shared Insights stylesheet, warm neutral borders, clear header contrast and semantic row and column headings. Check each table on desktop, tablet and narrow phones. Keep text readable and use a scrollable table wrapper if needed to prevent page overflow.
+- Before publishing a new article, review the full Insights catalogue in both directions. Link from the new article to relevant earlier coverage and revisit older articles for passages where the new piece would help readers. Add contextual links using descriptive words where they fit naturally. Preserve primary sources, avoid repetitive links and skip weak connections. No minimum count or automatic reciprocal links.
+- Include edits to older articles in the same approval preview. Identify each affected article and destination, test the links and verify them again after publication.

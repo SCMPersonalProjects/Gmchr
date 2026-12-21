@@ -30,6 +30,12 @@ Never push to `main` without step 4. Never force-push or rewrite history.
 - New photos: resize to about 1200 px on the long side, save as JPG in `assets/`, and add descriptive `alt` text.
 - Check the page still works on a phone (layouts already wrap; do not add fixed widths).
 
+## Standing rules for every Insights publication
+
+- Give every article table a visible outer border and a single line between all rows and columns, including header cells. Use the shared Insights stylesheet, warm neutral borders, clear header contrast and semantic row and column headings. Check each table on desktop, tablet and narrow phones. Keep text readable and use a scrollable table wrapper if needed to prevent page overflow.
+- Before publishing a new article, review the full Insights catalogue in both directions. Link from the new article to relevant earlier coverage and revisit older articles for passages where the new piece would help readers. Add contextual links using descriptive words where they fit naturally. Preserve primary sources, avoid repetitive links and skip weak connections. No minimum count or automatic reciprocal links.
+- Include edits to older articles in the same approval preview. Identify each affected article and destination, test the links and verify them again after publication.
+
 ## Off-limits without Sachin
 
 DNS, Cloudflare, Coolify, the deploy workflow, GitHub secrets and repo settings.
