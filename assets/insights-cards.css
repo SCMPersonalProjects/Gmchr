@@ -1,0 +1,21 @@
+/* Shared editorial cards: same media frame and aligned typography, without changing the featured article. */
+:is(#article-grid,#home-insights .project-home-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:0;align-items:stretch}
+:is(#article-grid,#home-insights .project-home-grid)>.article-card{display:flex;flex-direction:column;gap:0;min-width:0;width:100%;max-width:none;margin:0 0 26px;padding-bottom:23px;align-items:stretch}
+:is(#article-grid,#home-insights .project-home-grid)>.article-card>figure{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;margin:0;background:#f1e9da;min-width:0;min-height:0}
+:is(#article-grid,#home-insights .project-home-grid)>.article-card>figure>img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;max-height:none;aspect-ratio:auto;object-fit:cover;object-position:center}
+:is(#article-grid,#home-insights .project-home-grid) .card-image-note{position:absolute;left:0;bottom:0;max-width:100%;margin:0;padding:4px 8px;background:#2b2421e8;color:#faf6ee;font:400 11px/1.4 Jost,Arial,sans-serif;letter-spacing:0}
+:is(#article-grid,#home-insights .project-home-grid) .card-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding-top:15px}
+:is(#article-grid,#home-insights .project-home-grid) .card-copy>.eyebrow{font:500 10px/1.6 Jost,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#7b2d26;margin:0 0 7px}
+:is(#article-grid,#home-insights .project-home-grid) .card-copy>h3{font:400 30px/1.12 'Cormorant Garamond',Georgia,serif;margin:0 0 9px;overflow-wrap:anywhere}
+:is(#article-grid,#home-insights .project-home-grid) .card-copy>p:not(.eyebrow){font:400 15px/1.55 Jost,Arial,sans-serif;color:#5a4d44;margin:0 0 10px}
+:is(#article-grid,#home-insights .project-home-grid) .card-copy>.meta{margin-top:auto;font:400 13px/1.55 Jost,Arial,sans-serif;color:#5a4d44}
+@supports(grid-template-rows:subgrid){
+ :is(#article-grid,#home-insights .project-home-grid)>.article-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
+ :is(#article-grid,#home-insights .project-home-grid) .card-copy{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+ :is(#article-grid,#home-insights .project-home-grid) .card-copy>.meta{align-self:end}
+}
+@media(min-width:1000px){
+ :is(#article-grid,#home-insights .project-home-grid):has(>.article-card:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:900px){:is(#article-grid,#home-insights .project-home-grid){column-gap:19px}}
+@media(max-width:620px){:is(#article-grid,#home-insights .project-home-grid){grid-template-columns:minmax(0,1fr)}:is(#article-grid,#home-insights .project-home-grid)>.article-card{margin-bottom:22px}}
