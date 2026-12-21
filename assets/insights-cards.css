@@ -19,3 +19,5 @@
 }
 @media(max-width:900px){:is(#article-grid,#home-insights .project-home-grid){column-gap:19px}}
 @media(max-width:620px){:is(#article-grid,#home-insights .project-home-grid){grid-template-columns:minmax(0,1fr)}:is(#article-grid,#home-insights .project-home-grid)>.article-card{margin-bottom:22px}}
+
+:is(#article-grid,#home-insights .project-home-grid)>.article-card>figure>img[src$="thangka-enlightenment-manuscript.webp"]{object-position:center 92%}
