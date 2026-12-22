@@ -2,7 +2,7 @@
 
 ## 1. Website vision
 
-Develop gmchr.com into a distinctive, professional international HR practice and knowledge platform, with a particular focus on Bhutan, Gelephu Mindfulness City (GMC) and the evolving Asian economy.
+Develop gmchr.com into a distinctive HR services and knowledge platform for businesses building teams in Bhutan’s Gelephu Mindfulness City (GMC). Click2HR is the established international HR services company; Mindful HR Bhutan is its initiative dedicated to Bhutan and GMC. Lead with a concrete commercial proposition, supported by credible knowledge and professional relationships.
 
 Position Mindful HR Bhutan by Click2HR as a practice in its own right, with the potential to grow into an established organisation with a team, integrated capabilities and meaningful partnerships. Lead with our purpose, philosophy, expertise and potential contribution to businesses, people and Bhutan's employment and human capital ecosystem, rather than a personal brand or founder-led consultancy. Do not imply that future capabilities, partnerships or a local presence already exist.
 
@@ -14,7 +14,7 @@ The specific Bhutan-based commercial offering is still evolving. The website sho
 
 **Brand:** Mindful HR Bhutan by Click2HR
 
-**Primary tagline:**
+**Brand tagline (secondary to the descriptive homepage headline):**
 
 Growing businesses.
 Developing people.
@@ -36,11 +36,11 @@ Our approach combines:
 - Sustainable talent development.
 - Cross-border business expansion.
 
-Bhutan is our particular focus and inspiration. Singapore is our established professional and commercial foundation. Asia represents our wider opportunity.
+Bhutan and Gelephu Mindfulness City are the focus of this website. Singapore is Click2HR’s established professional and commercial foundation. General international HR services and broader Asian market coverage belong on Click2HR’s website.
 
 The brand should be able to evolve beyond GMC without losing its distinctive connection to Bhutan.
 
-Use collective language ('we', 'our') when representing the practice. Communicate quiet confidence, humility, professionalism and a genuine willingness to learn and contribute. Avoid self-promotional or self-centred messaging and claims of superiority. Our ambition is to build an organisation that can grow beyond any one individual, while respecting Bhutan's own knowledge, culture and development priorities.
+Use collective language ('we', 'our') when representing Mindful HR Bhutan. Communicate quiet confidence, professionalism and respect through useful, accurate content and practical services. Do not repeatedly qualify the offer with words such as hope, explore or particular interest. Do not use em dashes in any new or revised website copy. Avoid self-promotional or self-centred messaging and claims of superiority. Our ambition is to build an organisation that can grow beyond any one individual, while respecting Bhutan's own knowledge, culture and development priorities.
 
 ## 3. Professional credibility and Danielle's experience
 
@@ -82,7 +82,7 @@ Where appropriate, demonstrate these beliefs through Danielle's own experience o
 
 Do not portray Danielle or the practice as arriving in Bhutan to teach others how to do things. The positioning should communicate a genuine desire to contribute international experience while learning from Bhutan's own knowledge, culture and philosophy.
 
-### Enduring Click2HR brand principles — Culture, Compliance and Care
+### Enduring Click2HR brand principles: Culture, Compliance and Care
 
 These three principles are an established part of Click2HR's professional philosophy, developed before our interest in Bhutan and GMC. They are not marketing concepts created specifically for Bhutan. All three principles are interconnected and equally important. They inform future content, service development, technology solutions and thought leadership.
 
@@ -128,44 +128,46 @@ The preferred commercial concept is:
 
 **HR Department as a Service**
 
-Supporting businesses through an integrated and scalable local HR function that works alongside and connects with the client's existing group or regional HR team. The focus is on businesses that lack local HR expertise, capacity or resources, not on replacing established corporate HR functions.
+Set up and run an integrated HR function, working independently or alongside the client’s existing HR team. Ongoing HR and payroll operations are the central commercial offering, supported by advisory and project-based engagement options. Describe Click2HR as a Singapore-based international HR services company, not an advisory firm. HR and employment advisory is part of the offering, not its entire identity.
 
-**Your local HR function, connected to your wider HR team.**
+### Establish: HR Setup & Advisory
 
-The model has three interconnected areas describing what we do:
+- HR and employment advisory.
+- Employment arrangements and workforce planning.
+- Employment contracts, policies and handbooks.
+- Localisation of global HR policies.
+- HR and payroll setup.
+- Vendor evaluation, selection and commercial negotiations.
 
-### Establish — HR Foundations & Localisation
+### Operate: HR Operations & Payroll
 
-- Local employment frameworks, contracts and policies.
-- Adapting global HR standards to local requirements, culture and practices.
-- HR foundations, organisational foundations, processes and systems.
+- HR administration and employee records.
+- Payroll management.
+- Onboarding and offboarding.
+- Employee lifecycle management.
+- HR reporting and workforce data.
+- Liaison with authorities, where appropriate and authorised.
+- Vendor management and service coordination.
+- Ongoing employment compliance.
+- Employee relations and manager support.
 
-### Operate — HR & Payroll Delivery
+### Develop: Talent & Sustainable Employment Practices
 
-- Employee lifecycle management, administration and ongoing HR operations.
-- Payroll coordination and provider management, with payroll explicitly part of the commercial proposition.
-- Employee relations, ongoing compliance, operational management guidance and HR systems.
+- Local talent and capability development.
+- Career pathways and succession planning.
+- Knowledge transfer and progressive localisation.
+- Organisational and cross-cultural integration.
+- Employee wellbeing and GNH-inspired employment practices.
 
-### Develop — People & Practices
+Develop services are primarily project-based and delivered as needs arise. GNH-inspired employment practices are an area of ongoing development rather than an established Bhutan-specific product.
 
-- Workforce planning, recruitment and onboarding.
-- Local talent development, career architecture, knowledge transfer and succession.
-- Manager support, organisational development and continuous improvement of people practices.
-- Corporate happiness and GNH-inspired employment practices are emerging areas of exploration, particularly in Bhutan. Distinguish these from established international HR expertise.
+### Horizontal enabler: HR Engineering
 
-### Horizontal enabler — HR Engineering
+Designing, implementing, integrating and improving HR and payroll systems, processes and workflows, including coordination with technology providers and integration partners. Do not advertise future AI-enabled solutions before the capability is established.
 
-HR Engineering describes how we enable efficient, scalable and connected delivery across all three capability areas. It encompasses designing, building, implementing, connecting, automating and continuously improving HR infrastructure, systems, processes and workflows. Future AI-enabled solutions and new technology capabilities should be clearly identified as developing areas. Do not imply that bespoke products or Bhutan-specific systems are already available if they are not.
+### Guiding principles: Culture · Compliance · Care
 
-### Guiding principles — Culture · Compliance · Care
-
-These principles guide every capability and the way HR Engineering enables it. Present the model as one integrated HR function, not a catalogue of disconnected consulting services or a fourth service pillar for HR Engineering.
-
-The emphasis should be on ownership, continuity, proactive support and practical execution rather than hourly rates, individual tasks or fractional working arrangements.
-
-Individual projects may still serve as entry points into broader partnerships.
-
-Do not imply that all capabilities are already established or operational in Bhutan. Clearly distinguish existing Click2HR expertise from future Bhutan-specific offerings.
+These principles guide every capability. Present the model as one integrated HR function, not a catalogue of disconnected consulting services. Emphasise ownership, continuity and practical execution. Payroll management denotes taking responsibility, whether delivering directly or managing providers. Be clear about the agreed delivery scope, including in-country activities, legal advice or specialist requirements as appropriate. Do not claim an established Bhutan office, local delivery team or partnerships before they exist. Remote delivery through Click2HR is a normal part of the model.
 
 ## 6. Bhutan and Gelephu Mindfulness City
 
@@ -208,26 +210,26 @@ The website should communicate commercial credibility while remaining welcoming 
 
 ## 8. Simplified website structure
 
-Maintain a primarily one-page website at gmchr.com with the detailed About Danielle biography (about.html) and a dedicated Bhutan & GMC introduction (bhutan-gmc.html). Keep the homepage concise, and link its Why Bhutan & GMC section to the detailed page. Separate service and Insights pages remain deferred.
+Maintain a primarily one-page website at gmchr.com with the detailed About Danielle biography (about.html) and a dedicated Bhutan & GMC introduction (bhutan-gmc.html). Keep the homepage concise, and link its Employment in Gelephu Mindfulness City section to the detailed page. Retain the published Insights hub; separate service pages remain deferred.
 
-### Homepage — required order
+### Homepage: required order (approved 22 December 2026)
 
-1. Hero: approved tagline and concise practice positioning.
-2. Introduction to Mindful HR Bhutan.
-3. HR Department as a Service, including Establish, Operate, Develop and the horizontal HR Engineering layer.
-4. Our Principles — Culture, Compliance and Care.
-5. Why Bhutan & GMC.
-6. About Us — established Click2HR experience and capabilities, with a proportionate introduction to Danielle and a link to her detailed biography.
-7. Connect — an invitation to business conversations, knowledge exchange and future collaboration.
-8. Footer — Click2HR link, Singapore-based positioning and the independent advisory disclaimer.
+1. Hero: “HR for businesses building teams in Bhutan’s Gelephu Mindfulness City.” Explain the practical offer with HR advisory, HR foundations, day-to-day HR operations and local talent development. Retain the approved brand tagline as secondary copy and the existing Punakha Dzong photograph. State that Mindful HR Bhutan is an initiative of Click2HR, a Singapore-based international HR services company.
+2. HR Department as a Service: Establish, Operate, Develop and horizontal HR Engineering. Operate is the core ongoing service. Remove the repetitive original practice introduction.
+3. Employment in Gelephu Mindfulness City: visitor-focused employment and development context, with a link to the dedicated page.
+4. Our Principles: concise Culture, Compliance and Care, retaining “Protect the business. Respect the human.”
+5. About Us: established Click2HR expertise, international team and a proportionate introduction to Danielle.
+6. Featured Insights: maximum three approved articles, with accurate descriptions and informative links.
+7. Connect: lead with business enquiries while welcoming knowledge exchange and collaboration.
+8. Footer: Click2HR ownership and a factual independence disclaimer, without describing the business solely as HR advisory.
 
 ### Navigation and connections
 
-Use a compact sticky navigation header on desktop, and an accessible expandable menu on mobile. Use the same five navigation destinations on every page: Home (homepage hero), Our Approach (homepage practice introduction, followed by capabilities and principles), Bhutan & GMC (dedicated page), About Us (homepage organisation section), and Connect (homepage contact section). Ensure links land below the sticky header; the mobile menu should close after selecting a section and support keyboard operation. Both supplementary pages retain a clear Home link and the brand links back to the homepage. Preserve the separate Click2HR brand link and footer disclaimer.
+Use a compact sticky navigation header on desktop, and an accessible expandable menu on mobile. Use the same six navigation destinations on every page: Home (homepage hero), Our Approach (homepage HR Department as a Service, #services), Bhutan & GMC (dedicated page), Insights (knowledge hub), About Us (homepage organisation section), and Connect (homepage contact section). Ensure links land below the sticky header; the mobile menu should close after selecting a section and support keyboard operation. Both supplementary pages retain a clear Home link and the brand links back to the homepage. Preserve the separate Click2HR brand link and footer disclaimer.
 
 Link the established website https://click2hr.com/ through the “by Click2HR” branding, the About Us section and the footer. The brand and the Click2HR link are separate targets.
 
-Remove the existing GMC Launch Package and legacy FAQ sections from the one-page structure rather than replacing them with unconfirmed offerings. Retain the previously approved hero, practice introduction and HR Department as a Service sections unchanged unless separately approved.
+Remove the existing GMC Launch Package and legacy FAQ sections from the one-page structure rather than replacing them with unconfirmed offerings. Retain the revised homepage positioning, service model and section order unless separately approved. Preserve existing images, colours, fonts and visual identity.
 
 ### Our Principles
 
@@ -237,29 +239,29 @@ Explain Culture, Compliance and Care as equal, interconnected guiding principles
 
 Three interconnected principles guiding everything we do.
 
-**Culture — Understand the context.**
+**Culture: Understand the context.**
 
-We bridge organisational cultures, global expectations and local realities. By understanding the values, traditions and ways of working that shape each market, we help businesses operate effectively across borders while strengthening mutual understanding and respect.
+We help businesses build their own organisational culture while respecting the values, traditions and ways of working of the markets in which they operate.
 
-**Compliance — Protect and respect.**
+**Compliance: Protect and respect.**
 
-We protect businesses and their people by respecting the employment frameworks of the markets in which they operate. We translate requirements into practical, sustainable systems and everyday practices, making compliance an integral part of good business rather than a bureaucratic exercise.
+We translate employment requirements into practical systems and everyday processes that protect businesses and their people without unnecessary bureaucracy.
 
-**Care — Take ownership. Create opportunity.**
+**Care: Take ownership. Create opportunity.**
 
-We care for our clients' businesses and their people as we would our own. We take responsibility, exercise sound judgement and approach employment decisions with fairness and dignity, believing that business growth should create meaningful opportunities for people and communities.
+We take responsibility for our clients’ businesses and their people, balancing sustainable business decisions with fairness, dignity and meaningful opportunities for employees.
 
 **Protect the business. Respect the human.**
 
 Retain Cormorant Garamond and Jost, the established earth-brown, maroon, gold and ivory palette, and the elegant Bhutanese-inspired visual identity. Use restrained typography and spacing rather than generic corporate icons, unnecessary decorative symbols or religious imagery used purely for decoration. Consider dark earth-brown or maroon backgrounds with understated gold accents. Preview two or three visual directions on desktop and mobile and obtain explicit approval before publishing.
 
-### Why Bhutan & GMC
+### Employment in Gelephu Mindfulness City
 
-Explain why Bhutan and GMC are important to the practice and how our international HR experience could contribute, while acknowledging the importance of learning from Bhutan. Distinguish verified developments, informed perspectives and future possibilities. Avoid asserting operational capabilities, legal advice or local presence that have not been established. The supplementary Bhutan & GMC page should communicate the scale and long-term nation-building vision, international business momentum, governance and tax framework, human capital and diaspora, and the practical considerations of working, living and building in GMC. Distinguish announced plans, conditional approvals, active licences and demonstrable operations. Do not imply that highlighted organisations are our clients, partners or endorsers. Every time-sensitive item must be presented as of the last-reviewed date (18 December 2026 for the first draft), with official source links and appropriately qualified statements. Clearly distinguish existing services from planned development; confirm image reuse rights before publication. Connect naturally to our local HR, payroll, talent and HR Engineering ambitions, distinguishing established Click2HR capability from emerging GMC delivery.
+Explain the employment environment and practical considerations for people building businesses in Bhutan’s Gelephu Mindfulness City. Use market-specific, visitor-focused language rather than repeatedly explaining why we are interested in Bhutan. Distinguish verified developments, informed perspectives and future possibilities. Avoid asserting operational capabilities, legal advice or local presence that have not been established. The supplementary Bhutan & GMC page should communicate the scale and long-term nation-building vision, international business momentum, governance and tax framework, human capital and diaspora, and the practical considerations of working, living and building in GMC. Distinguish announced plans, conditional approvals, active licences and demonstrable operations. Do not imply that highlighted organisations are our clients, partners or endorsers. Every time-sensitive item must be presented as of the last-reviewed date (18 December 2026 for the first draft), with official source links and appropriately qualified statements. Clearly distinguish existing services from planned development; confirm image reuse rights before publication. Connect naturally to our local HR, payroll, talent and HR Engineering ambitions, distinguishing established Click2HR capability from emerging GMC delivery.
 
 ### About Us and supplementary biography
 
-Lead the homepage About Us section with Click2HR as a Singapore-based international HR practice and its distributed team across Southeast Asia. Present Mindful HR Bhutan as an initiative of Click2HR. Describe its combination of international HR expertise, regional and local operational capabilities, cross-cultural collaboration, technology-enabled delivery, continuous learning and professional development. Reflect the practice's belief that talent is everywhere but opportunity is not, including the ambition to create meaningful career opportunities beyond traditional economic centres. Use collective language, retain quiet confidence and do not exaggerate team size, geographic footprint or established Bhutan-specific capabilities. Introduce Danielle Leenders proportionately without a separate “Our Leadership” heading, as Founder and Managing Director, with her existing photograph and verified links to her detailed personal profile and her personal LinkedIn. Link to the original Click2HR website and verified company LinkedIn. The existing detailed biography is supplementary, and should tell her multicultural story, international HR experience, entrepreneurial journey, personal philosophy and connection to Bhutan rather than reproduce a LinkedIn CV. First-person storytelling is appropriate for this personal page if separately approved. Retain the biography and photographs unchanged for now. Future biography refinements, including removing the decorative diamond symbols and textile ornaments, require separate visual review and approval.
+Lead the homepage About Us section with Click2HR as a Singapore-based international HR services company with a team working across Southeast Asia. Present Mindful HR Bhutan as an initiative of Click2HR. Describe its combination of international HR expertise, regional and local operational capabilities, cross-cultural collaboration, technology-enabled delivery, continuous learning and professional development. Reflect the practice's belief that talent is everywhere but opportunity is not, including the ambition to create meaningful career opportunities beyond traditional economic centres. Use collective language, retain quiet confidence and do not exaggerate team size, geographic footprint or established Bhutan-specific capabilities. Introduce Danielle Leenders proportionately without a separate “Our Leadership” heading, as Founder and Managing Director, with her existing photograph and verified links to her detailed personal profile and her personal LinkedIn. Link to the original Click2HR website and verified company LinkedIn. The existing detailed biography is supplementary, and should tell her multicultural story, international HR experience, entrepreneurial journey, personal philosophy and connection to Bhutan rather than reproduce a LinkedIn CV. First-person storytelling is appropriate for this personal page if separately approved. Retain the biography and photographs unchanged for now. Future biography refinements, including removing the decorative diamond symbols and textile ornaments, require separate visual review and approval.
 
 Preserve the earlier plan for personal beliefs and wishes as a future original, culturally respectful prayer-flag-inspired section, not a requirement for the one-page homepage now. Do not reproduce sacred inscriptions or commercially repurpose religious symbols without appropriate understanding.
 
@@ -355,7 +357,7 @@ Remove or revise unconfirmed promises regarding GMC-specific hiring, compliance,
 
 Remove fractional HR as the primary positioning.
 
-Maintain the independent advisory disclaimer.
+Maintain the independence disclaimer: “We are independent and not affiliated with the Gelephu Mindfulness City Authority.”
 
 Until an operational presence in Bhutan is established, communicate that Mindful HR Bhutan is a Singapore-based Click2HR initiative with a particular focus on Bhutan and GMC.
 
@@ -409,17 +411,17 @@ Approval of the overarching website direction does not constitute approval of in
 
 ## 13. Simplified implementation priorities
 
-### Phase 1 — One-page homepage
+### Phase 1: One-page homepage
 
-The approved hero, practice introduction and integrated HR Department as a Service model are complete and should be retained unchanged. Complete the remaining homepage sections in the required order: Our Principles, Why Bhutan & GMC, About Us, Connect and Footer. Replace legacy launch-package and FAQ content. Implement compact sticky anchor-based navigation and an accessible mobile menu. Link the existing Click2HR website through the branding, About Us and footer. Keep the existing detailed biography as a supplementary page and update only its navigation/branding links as needed to keep them functional.
+The homepage was repositioned on 22 December 2026 around a clear HR services proposition for businesses building teams in Bhutan’s Gelephu Mindfulness City. Maintain the revised structure and service scope defined in sections 5 and 8. Retain the existing visual identity, site photography, navigation, biography and Insights content. Use the same Click2HR ownership and independence language in the common footer across all pages.
 
 Preview each change privately and obtain explicit approval before publishing. Draft wording for remaining sections must not be treated as approved merely because the layout and structure are approved.
 
-### Phase 2 — Refinement of the supplementary biography (optional)
+### Phase 2: Refinement of the supplementary biography (optional)
 
 Refine the biography and personal philosophy only where useful, including earlier agreed visual simplifications and any original prayer-flag-inspired treatment, with separate approval. Do not make the personal biography the focus of the homepage.
 
-### Phase 3 — Future growth (deferred)
+### Phase 3: Future growth (deferred)
 
 Introduce separate service or Insights pages only once the commercial offering, original content and ecosystem relationships warrant them. The dedicated Bhutan & GMC introduction has been approved; link to official concept galleries until public reproduction rights are confirmed. Develop additional specific services, partnerships, products and engagement models as actual needs and capabilities become clear.
 
